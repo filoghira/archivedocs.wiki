@@ -42,4 +42,27 @@ All files needed for the program are located in `user.home/archivedocs`. The dat
 
 ***
 
-# user.properties 
+# user.properties
+This is a template.
+`
+database.location = default
+database.storage.location = default
+width = 800
+height = 600
+file.icons.location = default
+`
+### database.location
+Specify the folder where the database is stored (relative path from `user.home/archivedocs`).
+DEFAULT: user name (right now it's hard coded: test)
+### database.storage.location
+Specify the folder where the files are stored (relative path from `user.home/archivedocs`).
+DEFAULT: docs
+### width, height
+Specify the window default size. It must be at least 800x600, if you try to write smaller dimensions they'll be set programmatically to 800 and 600.
+DEFAULT: 800, 600
+### file.icons.location
+Specify the folder where the icons are stored (relative path from `user.home/archivedocs`).
+DEFAULT: icons
+### file.icons.links
+Each row of this property specify a link to the icon for an extension in this form:
+`extension;URL`
