@@ -43,14 +43,7 @@ All files needed for the program are located in `user.home/archivedocs`. The dat
 ***
 
 # user.properties
-This is a template.
-`
-database.location = default
-database.storage.location = default
-width = 800
-height = 600
-file.icons.location = default
-`
+Application settings.
 ### database.location
 Specify the folder where the database is stored (relative path from `user.home/archivedocs`).
 DEFAULT: user name (right now it's hard coded: test)
@@ -64,5 +57,6 @@ DEFAULT: 800, 600
 Specify the folder where the icons are stored (relative path from `user.home/archivedocs`).
 DEFAULT: icons
 ### file.icons.links
-Each row of this property specify a link to the icon for an extension in this form:
-`extension;URL`
+A list of links for each file extension in the format: ext1=file1;ext2=file2
+Extension "default" is for each extension that is not specified.
+Value "default" tells the application to look in the default.properties file (class resource). Right now the only default icon link specified is for the default extension.
